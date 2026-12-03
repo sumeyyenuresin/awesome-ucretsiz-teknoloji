@@ -93,7 +93,7 @@ Katkıda bulunmak ister misin? [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına gö
 ### Yarışmalar / Competitions
 
 - 🇹🇷 [TEKNOFEST](https://www.teknofest.org/) - Robotik, insansız sistemler ve elektronik kategorilerinde yarışmalar.
-<!-- İlk ortak PR'da buraya yeni bir yarışma eklenecek. -->
+- 🇬🇧 [Hackster.io Contests](https://www.hackster.io/contests) - Donanım ve gömülü sistem projeleri için ödüllü yarışmalar.
 
 ## Genel Türkçe Kaynaklar / General Turkish Resources
 
@@ -104,6 +104,9 @@ Katkıda bulunmak ister misin? [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına gö
 ## Katkıda Bulunanlar / Contributors
 
 Bu liste birlikte büyüyor. Katkı sağlayan herkese teşekkürler!
+
+- [@sumeyyenuresin](https://github.com/sumeyyenuresin)
+- [@OrcunK1667](https://github.com/OrcunK1667)
 
 ## Lisans / License
 
